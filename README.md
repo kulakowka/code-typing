@@ -10,6 +10,4 @@
 
 Без сборки и зависимостей: статичные `index.html`, `style.css`, `app.js`.
 
-```bash
-firebase deploy --only hosting
-```
+Выкладка: пуш в `main`, GitHub Actions выкладывает сайт на Firebase Hosting.
